@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arthur Stepanyan | Network Engineering Portfolio</title>
+<meta name="description" content="Arthur Stepanyan, Technical Support Analyst in Sacramento, CA, working toward a junior NOC or network role. Labs, credentials and experience.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/theme.css">
+<script src="assets/theme.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="logo" href="./">&#x25C6; Arthur Stepanyan <span>/ network portfolio</span></a>
+  <nav class="site-nav" aria-label="Links">
+    <a class="ext" href="https://www.linkedin.com/in/artstep00/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <a class="ext" href="https://github.com/artstep00" target="_blank" rel="noopener">GitHub ↗</a>
+    <a class="nav-resume" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
+    <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme">
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+  </nav>
+</header>
+
+<main>
+
+  <div class="hero">
+    <!-- faint network topology; packets travel along three of the links -->
+    <svg class="hero-net" viewBox="0 0 1000 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <path class="link" id="net-a" d="M40,70 L230,36 L480,14 L720,44 L960,110"/>
+      <path class="link" id="net-b" d="M960,110 L905,290 L720,410 L430,430"/>
+      <path class="link" id="net-c" d="M40,70 L80,300 L250,415 L430,430"/>
+      <path class="link" d="M720,44 L835,190 L905,290"/>
+      <path class="link" d="M230,36 L80,300"/>
+      <circle class="node" cx="40" cy="70" r="6"/>
+      <rect class="node" x="223" y="29" width="14" height="14" rx="3"/>
+      <circle class="node" cx="480" cy="14" r="6"/>
+      <rect class="node" x="713" y="37" width="14" height="14" rx="3"/>
+      <circle class="node" cx="960" cy="110" r="6"/>
+      <circle class="node" cx="835" cy="190" r="5"/>
+      <rect class="node" x="898" y="283" width="14" height="14" rx="3"/>
+      <circle class="node" cx="720" cy="410" r="6"/>
+      <circle class="node" cx="430" cy="430" r="6"/>
+      <rect class="node" x="243" y="408" width="14" height="14" rx="3"/>
+      <circle class="node" cx="80" cy="300" r="6"/>
+      <circle class="packet" r="3"><animateMotion dur="22s" repeatCount="indefinite"><mpath href="#net-a"/></animateMotion></circle>
+      <circle class="packet" r="3"><animateMotion dur="27s" begin="-9s" repeatCount="indefinite"><mpath href="#net-b"/></animateMotion></circle>
+      <circle class="packet" r="3"><animateMotion dur="31s" begin="-4s" repeatCount="indefinite"><mpath href="#net-c"/></animateMotion></circle>
+    </svg>
+
+    <div class="wrap hero-inner">
+      <div class="photo">
+        <span class="ring"></span><span class="ring"></span><span class="ring"></span>
+        <img src="profile.jpg" alt="Portrait of Arthur Stepanyan" width="170" height="170">
+      </div>
+      <div>
+        <div class="eyebrow">// network engineering portfolio<span class="cursor" aria-hidden="true"></span></div>
+        <h1>Arthur <em>Stepanyan</em></h1>
+        <div class="role">Technical Support Analyst → Junior Network / NOC</div>
+        <p class="summary">
+          I'm a Technical Support Analyst in Sacramento, supporting store associates across 500+ retail locations.
+          Alongside POS, workstation, and access issues, I troubleshoot store network outages by SSHing into Cisco
+          switches, reading the output, and working from layer 1 up until the problem shows itself. I hold the
+          CompTIA A+, Network+, and Security+ and I'm taking the CCNA in January 2027. Outside work I build Cisco
+          routing and switching labs in Packet Tracer and run a Raspberry Pi monitoring stack at home. I'm working
+          toward a junior NOC or network role.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="resume.pdf" download="Arthur-Stepanyan-Resume.pdf">Download Resume</a>
+          <a class="btn" href="https://www.linkedin.com/in/artstep00/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            LinkedIn
+          </a>
+          <a class="btn" href="https://github.com/artstep00" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+
+    <section id="credentials" aria-labelledby="cred-h">
+      <h2 class="section-h" id="cred-h">credentials</h2>
+      <div class="cred-grid">
+        <div class="card cred"><div class="name">CompTIA A+</div><div class="issuer">CompTIA</div><span class="badge ok">Active</span></div>
+        <div class="card cred"><div class="name">CompTIA Network+</div><div class="issuer">CompTIA</div><span class="badge ok">Active</span></div>
+        <div class="card cred"><div class="name">CompTIA Security+</div><div class="issuer">CompTIA</div><span class="badge ok">Active</span></div>
+        <div class="card cred"><div class="name">Cisco CCNA</div><div class="issuer">Cisco</div><span class="badge warn">In Progress</span></div>
+      </div>
+    </section>
+
+    <section id="experience" aria-labelledby="exp-h">
+      <h2 class="section-h" id="exp-h">experience</h2>
+      <ol class="timeline">
+        <li>
+          <div class="when">Oct. 2026 – Present</div>
+          <h3>Technical Support Analyst</h3>
+          <div class="org">Williams Sonoma Inc.</div>
+          <p>Troubleshoot store network outages on Cisco switches over SSH. Isolate failing PoE links, access points, and POS endpoints. Support associates at 500+ stores and document in ServiceNow.</p>
+        </li>
+        <li>
+          <div class="when">Mar. 2026 – Oct. 2026</div>
+          <h3>Patient Care Coordinator with IT support duties</h3>
+          <div class="org">City of Trees Dental</div>
+          <p>Restored connectivity during an office-wide DNS outage. Repaired production workstations and imaging software.</p>
+        </li>
+        <li class="minor">
+          <div class="when">Jan. 2025 – Mar. 2026</div>
+          <h3>Lot Manager</h3>
+          <div class="org">Chiefs Pursuit Surplus</div>
+        </li>
+        <li class="minor">
+          <div class="when">Dec. 2021 – Dec. 2024</div>
+          <h3>Office Assistant II</h3>
+          <div class="org">Sacramento County Health Center</div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="labs" aria-labelledby="labs-h">
+      <h2 class="section-h" id="labs-h">labs</h2>
+      <div class="lab-grid">
+
+        <a class="card lab-card" href="/active-directory-home-lab/">
+          <div class="top"><span class="badge link">Write-up</span></div>
+          <h3>Active Directory Home Lab</h3>
+          <p>Windows Server 2025 and Windows 11 in Hyper-V: AD DS, AD-integrated DNS, OU design, domain join, Group Policy, an SMB share with drive mapping, and two simulated help desk tickets.</p>
+          <div class="chips"><span class="chip">Windows Server 2025</span><span class="chip">AD DS</span><span class="chip">DNS</span><span class="chip">Group Policy</span><span class="chip">PowerShell</span><span class="chip">Hyper-V</span></div>
+          <div class="stats"><span>2 VMs · 10 steps · 2 help desk tickets</span><span class="arrow" aria-hidden="true">→</span></div>
+        </a>
+
+        <div class="card lab-card">
+          <div class="top"><span class="badge muted">No write-up yet</span></div>
+          <h3>Cisco Routing &amp; Switching Labs</h3>
+          <p>Packet Tracer labs covering VLANs, STP, EtherChannel, static routing, OSPF, standard and extended ACLs, FHRP, IPv4/IPv6, DHCP, DNS, NTP.</p>
+          <div class="chips"><span class="chip">Packet Tracer</span><span class="chip">Cisco IOS</span><span class="chip">OSPF</span><span class="chip">VLANs</span><span class="chip">ACLs</span></div>
+          <div class="stats"><span>Packet Tracer · 11 topics</span></div>
+        </div>
+
+        <a class="card lab-card" href="https://github.com/artstep00/raspberry-pi-network-lab" target="_blank" rel="noopener">
+          <div class="top"><span class="badge link">Write-up</span></div>
+          <h3>Raspberry Pi Monitoring Stack</h3>
+          <p>Pi-hole for network-wide DNS filtering, plus Uptime Kuma and Netdata in Docker for uptime monitoring and real-time metrics, with remote access over WireGuard.</p>
+          <div class="chips"><span class="chip">Raspberry Pi</span><span class="chip">Docker</span><span class="chip">Pi-hole</span><span class="chip">Uptime Kuma</span><span class="chip">Netdata</span><span class="chip">WireGuard</span><span class="chip">DuckDNS</span></div>
+          <div class="stats"><span>5 services · remote access over WireGuard</span><span class="arrow" aria-hidden="true">→</span></div>
+        </a>
+
+        <div class="card lab-card planned">
+          <div class="top"><span class="badge muted">Planned</span></div>
+          <h3>Packet Tracer Network Build</h3>
+          <p>A documented multi-site topology write-up (coming after CCNA).</p>
+          <div class="stats"><span>Planned</span></div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-h">
+      <h2 class="section-h" id="skills-h">skills</h2>
+      <div class="card">
+        <div class="skill-row">
+          <h3>Networking</h3>
+          <div class="chips"><span class="chip">Cisco IOS CLI</span><span class="chip">SSH</span><span class="chip">Layer 1–2 Troubleshooting</span><span class="chip">Spanning Tree</span><span class="chip">PoE</span><span class="chip">TCP/IP</span><span class="chip">DNS</span><span class="chip">DHCP</span><span class="chip">VPN</span></div>
+        </div>
+        <div class="skill-row">
+          <h3>Systems</h3>
+          <div class="chips"><span class="chip">Windows 10/11</span><span class="chip">Windows Server</span><span class="chip">Active Directory</span><span class="chip">Hyper-V</span><span class="chip">Docker</span><span class="chip">Ubuntu Linux</span></div>
+        </div>
+        <div class="skill-row">
+          <h3>Tools</h3>
+          <div class="chips"><span class="chip">ServiceNow</span><span class="chip">PuTTY</span><span class="chip">BeyondTrust</span><span class="chip">PingID</span><span class="chip">Event Viewer</span><span class="chip">Process Monitor</span></div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <nav aria-label="Contact">
+      <a href="mailto:arthurstepanyan10@gmail.com">arthurstepanyan10@gmail.com</a>
+      <a href="https://www.linkedin.com/in/artstep00/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="https://github.com/artstep00" target="_blank" rel="noopener">GitHub ↗</a>
+    </nav>
+    <span class="where">Sacramento, CA</span>
+  </div>
+</footer>
+
+</body>
+</html>
